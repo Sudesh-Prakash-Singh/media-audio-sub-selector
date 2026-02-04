@@ -45,6 +45,7 @@ public class CmdExecutor {
         }
         else {
             log.info("using system path. make sure MKV tools are accessible from command line.");
+            mkvTools = new HashMap<>();
         }
     }
 
